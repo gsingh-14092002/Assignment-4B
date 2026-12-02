@@ -552,10 +552,6 @@
     content: var(--tw-content);
     right: 0px;
   }
-  .after\:bottom-0::after {
-    content: var(--tw-content);
-    bottom: 0px;
-  }
   .after\:bottom-20::after {
     content: var(--tw-content);
     bottom: calc(var(--spacing) * 20);
@@ -576,11 +572,6 @@
   .after\:translate-x-2::after {
     content: var(--tw-content);
     --tw-translate-x: calc(var(--spacing) * 2);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
-  .after\:-translate-y-2::after {
-    content: var(--tw-content);
-    --tw-translate-y: calc(var(--spacing) * -2);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .after\:translate-y-2::after {
@@ -721,16 +712,16 @@
       color: var(--color-white);
     }
   }
-  .toggle-btn > div {
+  .toggle-btn > span {
     rotate: 720deg;
     background-color: transparent;
   }
-  .toggle-btn > div::after {
+  .toggle-btn > span::after {
     --tw-translate-y: 0px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
     rotate: calc(45deg * -1);
   }
-  .toggle-btn > div::before {
+  .toggle-btn > span::before {
     --tw-translate-y: 0px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
     rotate: 45deg;
